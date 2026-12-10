@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Screenling — Privacy Policy &amp; Terms of Use | Hyo Studio</title>
+  <style>
+    :root {
+      --bg: #0f132e;
+      --card: #181e45;
+      --border: #2c356b;
+      --text: #eef2ff;
+      --muted: #b6c0e8;
+      --mint: #4ce0b2;
+      --cyan: #56ccf2;
+      --pink: #ff6e9c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top right, #232a63 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .hero {
+      background: linear-gradient(135deg, rgba(76, 224, 178, 0.14), rgba(86, 204, 242, 0.1));
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #091826;
+      background: var(--mint);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0;
+    }
+    .lang-tabs {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .lang-btn.active {
+      background: var(--cyan);
+      color: #081529;
+      border-color: var(--cyan);
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      color: var(--mint);
+    }
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 8px; }
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.92em;
+    }
+    a { color: var(--cyan); }
+    .highlight {
+      border-left: 3px solid var(--pink);
+      padding-left: 12px;
+      margin-top: 10px;
+      color: var(--muted);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 28px;
+    }
+    [data-lang="vi"] { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <span class="badge">Hyo Studio</span>
+      <h1>Screenling — Privacy Policy &amp; Terms of Use</h1>
+      <p class="meta">
+        <strong>Application:</strong> Screenling — Interactive Live Wallpaper Pet (<code>com.screenling.app</code>)<br />
+        <strong>Developer:</strong> Hyo Studio &nbsp;•&nbsp; <strong>Effective Date:</strong> December 10, 2026
+      </p>
+    </div>
+
+    <div class="lang-tabs">
+      <button class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
+      <button class="lang-btn" id="btn-vi" onclick="setLang('vi')">Tiếng Việt</button>
+    </div>
+
+    <!-- ENGLISH -->
+    <div data-lang="en">
+      <section>
+        <h2>1. Overview</h2>
+        <p><strong>Screenling</strong> is developed and published by <strong>Hyo Studio</strong>. We design our interactive live wallpaper and companion app to respect your privacy, RAM, and battery life.</p>
+      </section>
+
+      <section>
+        <h2>2. Information We Do NOT Collect</h2>
+        <ul>
+          <li><strong>Zero Sensitive Device Permissions:</strong> Screenling does <strong>not</strong> request access to your Camera, Microphone, Location, Contacts, Call Logs, SMS, or general Storage.</li>
+          <li><strong>Custom Background Photos:</strong> When you select a personal wallpaper photo, Screenling uses the system <strong>Android Photo Picker</strong>, granting temporary/scoped read access strictly to the single image you select. Photos never leave your device.</li>
+          <li><strong>Motion Sensors:</strong> The accelerometer runs locally on-device solely to detect shake gestures while the live wallpaper is visible; no sensor data is recorded or transmitted.</li>
+        </ul>
+      </section>
+
+      <section id="data-deletion">
+        <h2>3. Data Stored, Optional Cloud Sync &amp; Account Deletion</h2>
+        <ul>
+          <li><strong>Guest Mode (Local Storage &amp; Android Auto Backup):</strong> Core pet progress (Coins, Level, XP, unlocked pets/accessories/scenes, and daily streak) is stored locally in <code>screenling_progress.xml</code>, which may be backed up by standard Android Auto Backup. Device settings (FPS, pet size, language, theme) stay strictly on your device.</li>
+          <li><strong>Optional Google Sign-In &amp; Cloud Sync:</strong> If you choose to sign in with Google (via Android Credential Manager and Firebase Authentication), your game progress and Giftcode redemption receipts are stored in <strong>Google Cloud Firestore</strong> under your authenticated user ID (<code>users/{uid}</code>) for cross-device backup and sync.</li>
+          <li><strong>Account &amp; Data Deletion:</strong> You can permanently delete your Cloud Account and all server-side progress at any time directly inside the app at <strong>Settings → Cloud Sync → Delete Cloud Account</strong>. Local Guest data stays on your device until you clear app data or uninstall Screenling.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Third-Party Services</h2>
+        <p>Screenling integrates the following official Google services strictly within the Companion App (never inside the Live Wallpaper background service):</p>
+        <ul>
+          <li><strong>Google AdMob:</strong> Optional rewarded video ads in the Shop tab (subject to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>).</li>
+          <li><strong>Google Play Billing:</strong> Optional consumable Coin Pack purchases processed securely by Google Play.</li>
+          <li><strong>Firebase Authentication &amp; Cloud Firestore:</strong> Optional Google Sign-In, cross-device progress sync, and Giftcode validation.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Terms of Use</h2>
+        <ul>
+          <li>Virtual <strong>Coins</strong>, pets, accessories, color palettes, treats/toys, and scenes inside Screenling are digital entertainment items with <strong>no real-world monetary value</strong> and cannot be exchanged for cash.</li>
+          <li>Optional in-app purchases are handled exclusively through <strong>Google Play</strong> and are subject to Google Play's payment and refund policies.</li>
+          <li>Screenling is provided "as is" for personal entertainment.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. Contact Us</h2>
+        <p>If you have any questions about privacy, data deletion, or support for <strong>Screenling</strong>, please contact <strong>Hyo Studio</strong> via the developer contact email listed on the Google Play Store page for <code>com.screenling.app</code>.</p>
+      </section>
+    </div>
+
+    <!-- VIETNAMESE -->
+    <div data-lang="vi">
+      <section>
+        <h2>1. Giới thiệu chung</h2>
+        <p><strong>Screenling</strong> được phát triển và phát hành bởi <strong>Hyo Studio</strong>. Ứng dụng hình nền động thú cưng tương tác được thiết kế theo triết lý tôn trọng quyền riêng tư, tiết kiệm RAM và pin.</p>
+      </section>
+
+      <section>
+        <h2>2. Dữ liệu chúng tôi KHÔNG thu thập</h2>
+        <ul>
+          <li><strong>Không quyền nhạy cảm:</strong> Screenling <strong>không</strong> xin quyền Camera, Micro, Vị trí, Danh bạ, Nhật ký cuộc gọi, SMS hay Bộ nhớ chung.</li>
+          <li><strong>Ảnh nền cá nhân:</strong> Khi bạn chọn ảnh nền từ thư viện, Screenling sử dụng <strong>Android Photo Picker</strong> của hệ thống và chỉ đọc duy nhất bức ảnh bạn chọn ngay trên thiết bị, không tải ảnh lên máy chủ.</li>
+          <li><strong>Cảm biến chuyển động:</strong> Gia tốc kế chỉ chạy cục bộ khi hình nền động đang hiển thị để nhận biết thao tác lắc máy; không lưu hay gửi dữ liệu cảm biến ra ngoài.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Lưu trữ dữ liệu, Đồng bộ mây &amp; Xóa tài khoản</h2>
+        <ul>
+          <li><strong>Chế độ Khách (Lưu máy &amp; Android Auto Backup):</strong> Tiến trình cốt lõi (Xu, cấp độ, XP, thú cưng/phụ kiện/cảnh nền đã mở khóa, chuỗi điểm danh) lưu cục bộ trong <code>screenling_progress.xml</code> và hỗ trợ Android Auto Backup. Cài đặt riêng của máy (FPS, kích thước, ngôn ngữ, giao diện) chỉ lưu trên thiết bị.</li>
+          <li><strong>Đăng nhập Google &amp; Đồng bộ mây (tùy chọn):</strong> Nếu bạn chọn đăng nhập Google (qua Android Credential Manager và Firebase Authentication), tiến trình chơi và biên lai Giftcode được lưu trên <strong>Google Cloud Firestore</strong> theo mã người dùng (<code>users/{uid}</code>) để đồng bộ khi đổi máy.</li>
+          <li><strong>Xóa tài khoản &amp; dữ liệu:</strong> Bạn có thể xóa vĩnh viễn tài khoản Cloud và toàn bộ dữ liệu trên máy chủ bất cứ lúc nào ngay trong ứng dụng tại mục <strong>Cài đặt → Sao lưu đám mây → Xóa tài khoản &amp; dữ liệu mây</strong>. Dữ liệu Khách trên máy chỉ bị xóa khi bạn xóa dữ liệu app hoặc gỡ cài đặt.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Dịch vụ bên thứ ba</h2>
+        <p>Các dịch vụ chính thức của Google chỉ chạy trong ứng dụng điều khiển (không bao giờ chạy trong tiến trình nền Live Wallpaper):</p>
+        <ul>
+          <li><strong>Google AdMob:</strong> Quảng cáo video thưởng tùy chọn trong Cửa hàng (tuân thủ <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Chính sách bảo mật của Google</a>).</li>
+          <li><strong>Google Play Billing:</strong> Xử lý thanh toán an toàn cho các gói nạp Xu tùy chọn qua Google Play.</li>
+          <li><strong>Firebase Authentication &amp; Cloud Firestore:</strong> Hỗ trợ đăng nhập Google tùy chọn, đồng bộ tiến trình và xác thực Giftcode.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Điều khoản sử dụng</h2>
+        <ul>
+          <li><strong>Xu</strong>, thú cưng, phụ kiện, bảng màu, đồ ăn/đồ chơi và cảnh nền ảo trong Screenling chỉ phục vụ giải trí, <strong>không có giá trị tiền tệ thực</strong> và không thể quy đổi thành tiền mặt.</li>
+          <li>Mọi giao dịch mua gói Xu tùy chọn được xử lý trực tiếp qua <strong>Google Play</strong> và tuân theo chính sách thanh toán/hoàn tiền của Google Play.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. Liên hệ</h2>
+        <p>Mọi thắc mắc về quyền riêng tư, yêu cầu xóa dữ liệu hoặc hỗ trợ, vui lòng liên hệ <strong>Hyo Studio</strong> qua email nhà phát triển hiển thị trên trang Google Play Store của <code>com.screenling.app</code>.</p>
+      </section>
+    </div>
+
+    <footer>
+      Screenling v1.0.0 &bull; &copy; 2026 Hyo Studio
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('[data-lang]').forEach(el => {
+        el.style.display = el.getAttribute('data-lang') === lang ? 'block' : 'none';
+      });
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+    }
+  </script>
+</body>
+</html>
