@@ -9,6 +9,11 @@ Public static site (GitHub Pages) hosting Privacy Policies, Terms of Use, and Ac
   - Data Deletion Anchor: `https://hieu1110.github.io/hyo-studio-legal/screenling/#data-deletion`
   - Markdown Copy: `screenling/PRIVACY_POLICY.md`
 
+- **OrbClash: Loạn Bi Chiến** (`com.orbclash.android`)
+  - Web Page: `https://hieu1110.github.io/hyo-studio-legal/orbclash/`
+  - Data Deletion Anchor: `https://hieu1110.github.io/hyo-studio-legal/orbclash/#data-deletion`
+  - Markdown Copy: `orbclash/PRIVACY_POLICY.md`
+
 ## Adding a New Application
 
 1. Create a new folder named after the app (e.g. `my-next-app/`).
